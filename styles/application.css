@@ -1,0 +1,158 @@
+.application {
+    padding: 0 0 70px 0;
+    color: var(--color-main-black);
+}
+
+.application-title {
+    font-size: 45px;
+    font-weight: 700;
+    color: var(--color-main-black);
+    margin: 45px 0 25px 0;
+}
+
+.application-content {
+    display: flex;
+    gap: 60px;
+    max-width: 1200px;
+    margin: 0 auto;
+    align-items: flex-start;
+}
+
+.application-info {
+    flex: 1;
+    padding: 40px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+}
+
+.info-title {
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 20px;
+    color: lightcoral;
+}
+
+.info-description {
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 30px;
+    color: #666;
+}
+
+.contacts {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 16px;
+}
+
+.contact-icon {
+    font-size: 18px;
+}
+
+.application-form {
+    flex: 1;
+}
+
+.application-form-inner {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.form-group {
+    position: relative;
+}
+
+.form-input, .form-select, .form-textarea {
+    width: 100%;
+    padding: 15px;
+    border: 2px solid #e1e5eb;
+    border-radius: 8px;
+    font-size: 16px;
+    background: white;
+    transition: all 0.3s ease;
+}
+
+.form-input:focus, .form-select:focus, .form-textarea:focus {
+    outline: none;
+    border-color: lightcoral;
+    box-shadow: 0 0 0 3px rgba(44, 90, 160, 0.1);
+}
+
+.form-label {
+    position: absolute;
+    left: 15px;
+    top: 15px;
+    color: #999;
+    font-size: 16px;
+    transition: all 0.3s ease;
+    pointer-events: none;
+}
+
+.form-input:focus + .form-label,
+.form-input:not(:placeholder-shown) + .form-label {
+    top: -10px;
+    left: 10px;
+    font-size: 12px;
+    background: white;
+    padding: 0 5px;
+    color: lightcoral;
+}
+
+.form-textarea {
+    min-height: 120px;
+    resize: vertical;
+    font-family: inherit;
+}
+
+.submit-btn {
+    padding: 16px 40px;
+    background: lightcoral;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 18px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-top: 10px;
+}
+
+.submit-btn:hover {
+    background: rgb(167, 63, 63);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(92, 33, 45, 0.3);
+}
+
+
+
+@media (max-width: 480px) {
+    .application {
+        padding: 60px 0;
+    }
+    
+    .application-title {
+        font-size: 24px;
+    }
+    
+    .application-info {
+        padding: 20px;
+    }
+    
+    .form-input, .form-select, .form-textarea {
+        padding: 12px;
+    }
+    
+    .submit-btn {
+        padding: 14px 30px;
+        font-size: 16px;
+    }
+}
